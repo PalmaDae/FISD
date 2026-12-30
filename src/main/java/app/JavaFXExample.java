@@ -1,5 +1,8 @@
 package app;
 
+// Написать окно на swing/javafx
+// 50. Как создать группу элементов и прикрепить её к сцене (VBox с лейблом и кнопкой)
+
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;

@@ -1,5 +1,7 @@
 package entity;
 
+// Сущность категории товара для CategoryDao/TovarDao: идентификатор и название
+
 public class Category {
     public int id;
     public String name;

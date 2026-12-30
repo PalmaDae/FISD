@@ -1,4 +1,4 @@
-`<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <%--Написать код на JSP/FreeMarker, который генерит html список, использую ArrayList товаров. --%>
 <%--Нужно вывести, название, ссылку и цену, если товар из листа акционный.--%>
 

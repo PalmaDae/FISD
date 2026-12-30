@@ -1,5 +1,7 @@
 package socket;
 
+//Отправить http запрос через сокеты (в http запросе передаётся название товара, категория)
+
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;

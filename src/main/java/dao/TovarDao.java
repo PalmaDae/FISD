@@ -1,5 +1,8 @@
 package dao;
 
+// Написать метод для получения списка товаров из БД;
+// категория товара берётся по внешнему ключу category_id из списка категорий
+
 import entity.Category;
 import entity.Tovar;
 

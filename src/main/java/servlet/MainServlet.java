@@ -11,13 +11,13 @@ import java.io.BufferedOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-//В запросе передается параметр zimageName, написать код сервлета,
+//В запросе передается параметр imageName, написать код сервлета,
 // который по этому запросу возвращает картинку. Нужно также дать понять клиенту, что мы вернули именно картинку (content type)
 
 @WebServlet("/main")
 public class MainServlet  extends HttpServlet {
     @Override
-    protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+    protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 
         String imageName = req.getParameter("imageName");
 
@@ -36,11 +36,6 @@ public class MainServlet  extends HttpServlet {
         while ((byteR = bis.read()) != -1) {
             bos.write(byteR);
         }
-
-    }
-
-    @Override
-    protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 
     }
 }

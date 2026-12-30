@@ -1,5 +1,7 @@
 package swing;
 
+// Написать окно на swing/javafx
+
 import javax.swing.*;
 import java.awt.*;
 

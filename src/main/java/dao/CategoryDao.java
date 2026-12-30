@@ -1,5 +1,7 @@
 package dao;
 
+// Написать метод для получения списка категорий из БД
+
 import entity.Category;
 
 import java.sql.*;

@@ -1,16 +1,21 @@
 #напишите запрос http, который создает пользователя, получает какую-то инфу и тд
 
-#POST /users HTTP/1.1
-#Host: localhost:8080
-#Content-Type: application/json
-#Content-Length: 69
-#Connection: close
-#
-#{
-#  "username": "palmadae",
-#  "email": "palmadae@mail.ru",
-#  "password": "ilovearsik"
-#}
+POST /users HTTP/1.1
+Host: localhost:8080
+Content-Type: application/xml
+Content-Length: 69
+Connection: close
+
+<user>
+    <username>palmadae</username>
+    <email>p@mail.ru</email>
+    <pass>12345</pass>
+</user>
+<!--{-->
+<!--  "username": "palmadae",-->
+<!--  "email": "palmadae@mail.ru",-->
+<!--  "password": "ilovearsik"-->
+<!--}-->
 
 GET /users/palmadae HTTP/1.1
 Host: localhost:8080

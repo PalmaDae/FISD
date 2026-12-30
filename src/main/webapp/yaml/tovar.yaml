@@ -1,0 +1,18 @@
+#product:
+#  id: 101
+#  name: Ноутбук
+#  price: 73400
+#  category: Электроника
+#  category_id: 56
+#  address:
+#    city: Kazan
+#    house: 8
+#    corpus: b
+
+tovar:
+  id: 101
+  name: Ноут
+  cost: 15000
+  category:
+    id: 15
+    name: Электроника

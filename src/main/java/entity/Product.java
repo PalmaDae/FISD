@@ -1,5 +1,7 @@
 package entity;
 
+// Сущность товара для задач с сервлетами и JSP/FreeMarker: название, ссылка, цена, признак акции
+
 public class Product {
     public String name;
     public String link;

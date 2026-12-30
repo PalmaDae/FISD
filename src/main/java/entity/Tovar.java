@@ -1,5 +1,7 @@
 package entity;
 
+// Сущность товара для TovarDao: идентификатор, название, стоимость и категория
+
 public class Tovar {
     public int id;
     public String name;

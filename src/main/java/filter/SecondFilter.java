@@ -1,5 +1,8 @@
 package filter;
 
+// Написать фильтр, который проверяет роль пользователя из сессии
+// и не пускает не-админа на /admin, перенаправляя на /main
+
 import entity.User;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

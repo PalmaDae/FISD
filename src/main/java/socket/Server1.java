@@ -1,5 +1,8 @@
 package socket;
 
+// Написать код с использованием ServerSocket. Два клиента подключаются,
+// один передаёт сообщение, другой получает. Потом оба отключаются
+
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;

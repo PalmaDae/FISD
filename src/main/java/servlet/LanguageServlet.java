@@ -1,5 +1,8 @@
 package servlet;
 
+// Куки: сохранить выбранный пользователем язык в cookie (с max-age и path="/"),
+// чтобы настройка была доступна всему сайту, и передать язык в JSP
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.Cookie;
@@ -21,8 +24,6 @@ public class LanguageServlet extends HttpServlet {
     public void doPost(HttpServletRequest req, HttpServletResponse rsp) throws ServletException, IOException {
         String lang = req.getParameter("lang");
 
-        System.out.println(lang);
-
         Cookie cookie = new Cookie("lang", lang);
         cookie.setMaxAge(60*60*30);
 
@@ -31,8 +32,6 @@ public class LanguageServlet extends HttpServlet {
         req.setAttribute("lang", lang);
 
         rsp.addCookie(cookie);
-
-        System.out.println(cookie.getName());
 
         req.getRequestDispatcher(req.getContextPath()+ "/jsp/lang").forward(req,rsp);
     }

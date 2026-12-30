@@ -2,6 +2,7 @@ package servlet;
 
 //Написать метод сервлета, который обрабатывает заказ с именем товара, количеством
 
+import entity.User;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -30,16 +31,26 @@ public class OrderServlet extends HttpServlet {
             throw new RuntimeException(e);
         }
 
-        String sql = "insert into books set name = ?, count = ?";
+        User user = (User) req.getSession().getAttribute("user");
+
+        String sql = "insert into orders set name = ?, count = ? user_id = ?";
+
+        Order order = new Order(name, count, user);
+//        orderService.createOrder(order);
+
+        orderService.createOrder(name, count, user);
 
         try {
             PreparedStatement ps = connection.prepareStatement(sql);
             ps.setString(1, name);
             ps.setInt(2, Integer.parseInt(count));
+            ps.setInt(3, user.getId();
             ps.executeUpdate();
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
+
+
     }
 
     @Override

@@ -25,10 +25,10 @@ public class HtttpGetProduct {
         out.write(req);
         out.flush();
 
-        String line;
-        while ((line = in.readLine()) != null) {
-            System.out.println(line);
-        }
+//        String line;
+//        while ((line = in.readLine()) != null) {
+//            System.out.println(line);
+//        }
 
         socket.close();
     }

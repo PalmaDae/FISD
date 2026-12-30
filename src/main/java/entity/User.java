@@ -1,7 +1,13 @@
 package entity;
 
+// Сущность пользователя для работы с сессией, ролями и фильтрами
+
 public class User {
-    public String role;
+    private String role;
+
+    public String getRole() {
+        return role;
+    }
 
     public User(String role) {
         this.role = role;
